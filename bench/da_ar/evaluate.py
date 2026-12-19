@@ -6,10 +6,10 @@ from pathlib import Path
 
 import numpy as np
 import torch
-from pronunciada.text.ipa import token_ids
+from fit import Adapter, read, ta
 from torch.nn.functional import ctc_loss
 
-from fit import Adapter, read, ta
+from pronunciada.text.ipa import token_ids
 
 
 def substitute(row):

@@ -4,10 +4,10 @@ import re
 import sys
 from pathlib import Path
 
+from speak import ipa
+
 from pronunciada.text.generic import reference_from_ipa
 from pronunciada.text.ipa import to_ids
-
-from speak import ipa
 
 m = None
 

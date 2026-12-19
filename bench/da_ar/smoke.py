@@ -1,11 +1,11 @@
 """Small checks on synthetic posteriors. Run directly after installing the benchmark dependencies."""
 
 import numpy as np
-from pronunciada.text.ipa import token_ids
-
 from evaluate import loss, substitute
 from fit import Adapter, ta
 from refs import tokens, transcribe
+
+from pronunciada.text.ipa import token_ids
 
 
 def main():
