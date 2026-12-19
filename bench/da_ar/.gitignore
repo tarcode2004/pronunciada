@@ -1,0 +1,12 @@
+**/raw/
+**/hf/
+**/lp/
+**/wav/
+**/train/
+**/dev/
+**/test/
+**/*.tsv
+**/*.gz
+**/*.npz
+**/*.jsonl
+**/archives.json

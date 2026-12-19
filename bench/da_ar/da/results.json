@@ -1,0 +1,50 @@
+{
+  "test": 200,
+  "prompts": 200,
+  "pairs": 200,
+  "metrics": {
+    "raw_ctc": 3.7628087301487363,
+    "candidate_ctc": 1.8064504143797109,
+    "relative_drop": 0.5199196812992657,
+    "raw_preference": 0.69,
+    "candidate_preference": 0.93,
+    "preference_change": 0.24
+  },
+  "intervals": {
+    "raw_ctc": [
+      3.7222040101951452,
+      3.805561561615317
+    ],
+    "candidate_ctc": [
+      1.7813739368130153,
+      1.8327715837300727
+    ],
+    "relative_drop": [
+      0.5137797524625514,
+      0.5264275743978546
+    ],
+    "raw_preference": [
+      0.625,
+      0.755
+    ],
+    "candidate_preference": [
+      0.89,
+      0.965
+    ],
+    "preference_change": [
+      0.185,
+      0.305
+    ]
+  },
+  "dev": {
+    "base": {
+      "median": 3.7495694287464056,
+      "p95": 4.23960680084427
+    },
+    "candidate": {
+      "median": 1.7742240057755536,
+      "p95": 2.244670390554866
+    }
+  },
+  "eligible": true
+}
